@@ -14,3 +14,4 @@ payload:
   - DOMAIN-SUFFIX,code.claude.com # Claude Code（代码沙箱、开发工具）
   - DOMAIN-SUFFIX,platform.claude.com # 开发者平台相关
   - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,datadoghq.com
